@@ -1,0 +1,20 @@
+{
+  "id": "qu-studio",
+  "name": "QU Studio",
+  "author": "QU Studio",
+  "description": "A native desktop workspace that turns the coding agents you already use into a team. Talk to Q, your personal assistant, to split work onto a board, run Claude Code, Codex and ACP agents across your computers, check work against prototypes, and step in only to decide.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://qu.studio",
+  "source": null,
+  "publishedAt": "2026-12-27T04:50:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
